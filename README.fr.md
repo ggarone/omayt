@@ -15,9 +15,9 @@
 
 <br />
 
-<a href="./assets/screenrecording-2026-12-12_14-36-27.mp4"><img src="./assets/demo.gif" alt="Aperçu animé du menu principal d’omayt avec le thème Ethereal" width="800" /></a>
+<a href="./assets/demos/menu.mp4"><img src="./assets/demos/menu.gif" alt="Aperçu animé du menu principal d’omayt avec le thème Ethereal" width="800" /></a>
 
-**[Voir la démonstration (MP4)](./assets/screenrecording-2026-12-12_14-36-27.mp4)**
+**[Voir la démonstration (MP4)](./assets/demos/menu.mp4)**
 
 </div>
 
@@ -41,10 +41,10 @@ Le menu, `fzf`, le panneau d’aperçu et le visualiseur Cava reprennent le thè
 
 | | |
 | :---: | :---: |
-| [![Menu principal d’omayt avec le thème Last Horizon](./assets/screenshot-2026-12-12_14-35-26-omayt.png)](./assets/screenshot-2026-12-12_14-35-26-omayt.png)<br>**Last Horizon** | [![Menu principal d’omayt avec le thème Tokyo Night](./assets/screenshot-2026-12-12_14-35-51-omayt.png)](./assets/screenshot-2026-12-12_14-35-51-omayt.png)<br>**Tokyo Night** |
-| [![Menu principal d’omayt avec le thème Gruvbox](./assets/screenshot-2026-12-12_14-36-10-omayt.png)](./assets/screenshot-2026-12-12_14-36-10-omayt.png)<br>**Gruvbox** | [![Menu principal d’omayt avec le thème Retro 82](./assets/screenshot-2026-12-12_14-37-01-omayt.png)](./assets/screenshot-2026-12-12_14-37-01-omayt.png)<br>**Retro 82** |
+| [![Menu principal d’omayt avec le thème Last Horizon](./assets/screenshots/last-horizon.png)](./assets/screenshots/last-horizon.png)<br>**Last Horizon** | [![Menu principal d’omayt avec le thème Tokyo Night](./assets/screenshots/tokyo-night.png)](./assets/screenshots/tokyo-night.png)<br>**Tokyo Night** |
+| [![Menu principal d’omayt avec le thème Gruvbox](./assets/screenshots/gruvbox.png)](./assets/screenshots/gruvbox.png)<br>**Gruvbox** | [![Menu principal d’omayt avec le thème Retro 82](./assets/screenshots/retro-82.png)](./assets/screenshots/retro-82.png)<br>**Retro 82** |
 
-*Les captures et la vidéo ont été réalisées avec la v1.6.9.*
+*Les captures montrent la version 2.0.0 dans Foot. La démonstration a été enregistrée avec la version 1.6.9.*
 
 ---
 

@@ -4,10 +4,10 @@ summary = "Fast, visual terminal YouTube client in Rust — built for Omarchy Li
 categories = ["AudioVideo", "Video", "Audio", "Player"]
 icon = "assets/icon.svg"
 screenshots = [
-  "assets/screenshot-2026-12-12_14-35-26-omayt.png",
-  "assets/screenshot-2026-12-12_14-35-51-omayt.png",
-  "assets/screenshot-2026-12-12_14-36-10-omayt.png",
-  "assets/screenshot-2026-12-12_14-37-01-omayt.png",
+  "assets/screenshots/last-horizon.png",
+  "assets/screenshots/tokyo-night.png",
+  "assets/screenshots/gruvbox.png",
+  "assets/screenshots/retro-82.png",
 ]
 terminal = true
 

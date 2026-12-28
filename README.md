@@ -15,9 +15,9 @@
 
 <br />
 
-<a href="./assets/screenrecording-2026-12-12_14-36-27.mp4"><img src="./assets/demo.gif" alt="Animated preview of the omayt main menu in the Ethereal theme" width="800" /></a>
+<a href="./assets/demos/menu.mp4"><img src="./assets/demos/menu.gif" alt="Animated preview of the omayt main menu in the Ethereal theme" width="800" /></a>
 
-**[Watch the demo (MP4)](./assets/screenrecording-2026-12-12_14-36-27.mp4)**
+**[Watch the demo (MP4)](./assets/demos/menu.mp4)**
 
 </div>
 
@@ -41,10 +41,10 @@ The menu, `fzf`, preview pane and Cava visualizer follow your active Omarchy the
 
 | | |
 | :---: | :---: |
-| [![omayt main menu in the Last Horizon theme](./assets/screenshot-2026-12-12_14-35-26-omayt.png)](./assets/screenshot-2026-12-12_14-35-26-omayt.png)<br>**Last Horizon** | [![omayt main menu in the Tokyo Night theme](./assets/screenshot-2026-12-12_14-35-51-omayt.png)](./assets/screenshot-2026-12-12_14-35-51-omayt.png)<br>**Tokyo Night** |
-| [![omayt main menu in the Gruvbox theme](./assets/screenshot-2026-12-12_14-36-10-omayt.png)](./assets/screenshot-2026-12-12_14-36-10-omayt.png)<br>**Gruvbox** | [![omayt main menu in the Retro 82 theme](./assets/screenshot-2026-12-12_14-37-01-omayt.png)](./assets/screenshot-2026-12-12_14-37-01-omayt.png)<br>**Retro 82** |
+| [![omayt main menu in the Last Horizon theme](./assets/screenshots/last-horizon.png)](./assets/screenshots/last-horizon.png)<br>**Last Horizon** | [![omayt main menu in the Tokyo Night theme](./assets/screenshots/tokyo-night.png)](./assets/screenshots/tokyo-night.png)<br>**Tokyo Night** |
+| [![omayt main menu in the Gruvbox theme](./assets/screenshots/gruvbox.png)](./assets/screenshots/gruvbox.png)<br>**Gruvbox** | [![omayt main menu in the Retro 82 theme](./assets/screenshots/retro-82.png)](./assets/screenshots/retro-82.png)<br>**Retro 82** |
 
-*The screenshots and demo were captured on v1.6.9.*
+*The screenshots show v2.0.0 in Foot. The demo was recorded on v1.6.9.*
 
 ---
 

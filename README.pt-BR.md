@@ -15,9 +15,9 @@
 
 <br />
 
-<a href="./assets/screenrecording-2026-12-12_14-36-27.mp4"><img src="./assets/demo.gif" alt="Prévia animada do menu principal do omayt com o tema Ethereal" width="800" /></a>
+<a href="./assets/demos/menu.mp4"><img src="./assets/demos/menu.gif" alt="Prévia animada do menu principal do omayt com o tema Ethereal" width="800" /></a>
 
-**[Assista à demonstração (MP4)](./assets/screenrecording-2026-12-12_14-36-27.mp4)**
+**[Assista à demonstração (MP4)](./assets/demos/menu.mp4)**
 
 </div>
 
@@ -41,10 +41,10 @@ O menu, o `fzf`, o painel de prévia e o visualizador Cava acompanham o tema ati
 
 | | |
 | :---: | :---: |
-| [![Menu principal do omayt com o tema Last Horizon](./assets/screenshot-2026-12-12_14-35-26-omayt.png)](./assets/screenshot-2026-12-12_14-35-26-omayt.png)<br>**Last Horizon** | [![Menu principal do omayt com o tema Tokyo Night](./assets/screenshot-2026-12-12_14-35-51-omayt.png)](./assets/screenshot-2026-12-12_14-35-51-omayt.png)<br>**Tokyo Night** |
-| [![Menu principal do omayt com o tema Gruvbox](./assets/screenshot-2026-12-12_14-36-10-omayt.png)](./assets/screenshot-2026-12-12_14-36-10-omayt.png)<br>**Gruvbox** | [![Menu principal do omayt com o tema Retro 82](./assets/screenshot-2026-12-12_14-37-01-omayt.png)](./assets/screenshot-2026-12-12_14-37-01-omayt.png)<br>**Retro 82** |
+| [![Menu principal do omayt com o tema Last Horizon](./assets/screenshots/last-horizon.png)](./assets/screenshots/last-horizon.png)<br>**Last Horizon** | [![Menu principal do omayt com o tema Tokyo Night](./assets/screenshots/tokyo-night.png)](./assets/screenshots/tokyo-night.png)<br>**Tokyo Night** |
+| [![Menu principal do omayt com o tema Gruvbox](./assets/screenshots/gruvbox.png)](./assets/screenshots/gruvbox.png)<br>**Gruvbox** | [![Menu principal do omayt com o tema Retro 82](./assets/screenshots/retro-82.png)](./assets/screenshots/retro-82.png)<br>**Retro 82** |
 
-*As capturas e o vídeo foram feitos na v1.6.9.*
+*As capturas mostram a versão 2.0.0 no Foot. A demonstração foi gravada na versão 1.6.9.*
 
 ---
 
